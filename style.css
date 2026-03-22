@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+header {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 15px;
+}
+
+section {
+    background: white;
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #333;
+    border-bottom: 2px solid #ddd;
+}
+
+a {
+    color: lightblue;
+    text-decoration: none;
+}
